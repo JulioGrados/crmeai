@@ -1,0 +1,8 @@
+export { default as LoginForm } from './auth/loginForm'
+export { BoardHeader } from './sales/boardHeader'
+export { BoardSale } from './sales/boardSale'
+export { BoardAccounting } from './accounting/board'
+export { AddLead } from './leads/addLead'
+export { EditLead } from './leads/editLead'
+export { TemplateAdd } from './template/templateAdd'
+export { TemplateEdit } from './template/templateEdit'
