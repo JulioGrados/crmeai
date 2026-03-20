@@ -29,7 +29,7 @@ const connect = token => {
       token
     }
   })
-  
+
   return socket
 }
 
